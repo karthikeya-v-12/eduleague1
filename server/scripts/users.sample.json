@@ -1,0 +1,25 @@
+[
+  {
+    "name": "Student One",
+    "email": "student1001@klh.edu.in",
+    "password": "Password1",
+    "role": "student",
+    "year": 2,
+    "branch": "CSE"
+  },
+  {
+    "name": "Student Two",
+    "email": "student1002@klh.edu.in",
+    "password": "Password1",
+    "role": "student",
+    "year": 3,
+    "branch": "IT"
+  },
+  {
+    "name": "Teacher One",
+    "email": "teacher1001@klh.edu.in",
+    "password": "Password1",
+    "role": "teacher",
+    "department": "CSE"
+  }
+]
